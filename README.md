@@ -1,5 +1,8 @@
 # fecklesspleb-actors-mcp
 
+[![fecklesspleb/actors-mcp MCP server](https://glama.ai/mcp/servers/fecklesspleb/actors-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fecklesspleb/actors-mcp)
+
+
 <!-- mcp-name: io.github.fecklesspleb/actors-mcp -->
 
 An MCP server that gives AI agents 14 tools: 10 on by default for SEO audits, page metadata, sitemaps, Hacker News search and job listings, plus 4 opt-in web tools for Markdown crawling, image downloads, screenshots and broken-link checks. Each tool runs one of my public Apify Actors and returns the results in the tool response.
